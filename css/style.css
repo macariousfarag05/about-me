@@ -163,3 +163,31 @@ article p {
         margin-left: 0;
     }
 }
+
+/* Final portfolio: readable text, gallery polish and animation demonstration */
+#bio p, #hobbies p { margin: 0 0 1rem; }
+#hobbies ul { margin-bottom: 1rem; align-self: center; }
+#hobbies p { align-self: stretch; }
+#gallery img { aspect-ratio: 4 / 3; object-fit: cover; }
+#gallery figure { overflow: hidden; }
+#gallery img { transition: transform .25s ease; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #gallery figure:hover img { transform: scale(1.035); }
+}
+#lit { columns: auto; }
+#lit .blog-copy { max-width: 76ch; margin: auto; }
+#lit h3 { color: var(--blue); break-after: avoid; }
+#lit p:first-child::first-letter { float: none; font-size: inherit; line-height: inherit; margin: 0; color: inherit; }
+#lit a { color: var(--blue); overflow-wrap: anywhere; }
+.animation-demo { margin: 1.5rem 0; padding: 1rem; border: 2px solid var(--gold); border-radius: 12px; background: var(--pale-blue); text-align: center; }
+.demo-stage { min-height: 150px; display: grid; place-items: center; padding: 1.5rem; background: var(--navy); border-radius: 8px; }
+.demo-square { display: grid; place-items: center; width: 68px; height: 68px; border-radius: 10px; background: var(--gold); color: var(--navy); font-weight: 700; }
+.demo-square.playing { animation: rise .8s ease-in-out; }
+@keyframes rise { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-24px); } }
+.animation-demo figcaption { margin: .75rem 0; }
+.animation-demo pre { text-align: left; white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; background: var(--white); border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) {
+  .demo-square.playing { animation: none; }
+  #gallery img { transition: none; }
+}
+footer a { color: #F1CF91; text-decoration: underline; }
