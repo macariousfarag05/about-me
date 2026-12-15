@@ -67,3 +67,14 @@ main { padding-inline: 1.25rem; }
   .navbar-links { width: auto; }
   .navbar-links ul { flex-direction: row; align-items: center; }
 }
+
+/* Accessible mobile hamburger menu */
+.logo img { width: 64px; height: 64px; }
+.menu-toggle { display: none; align-items: center; gap: .5rem; padding: .65rem 1rem; color: var(--white); background: var(--blue); border: 2px solid var(--gold); border-radius: 8px; font: inherit; cursor: pointer; }
+.menu-toggle:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+.js-ready .menu-toggle { display: inline-flex; }
+.js-ready .navbar-links:not(.is-open) { display: none; }
+@media screen and (min-width: 60em) {
+  .js-ready .menu-toggle { display: none; }
+  .js-ready .navbar-links:not(.is-open) { display: block; }
+}
