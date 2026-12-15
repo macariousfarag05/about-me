@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="My personal About Me website">
-  <title>About Me | My Website</title>
+  <title>Macarious Farag | About Me</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
@@ -15,12 +16,14 @@
   <header>
     <nav class="navbar" aria-label="Main navigation">
       <div class="logo">
+      <img src="img/logo.svg" alt="MF monogram" width="64" height="64">
       <p class="eyebrow">MY PERSONAL WEBSITE</p>
-      <h1>Welcome to My About Me Page!</h1>
+      <h1>Macarious Farag</h1>
       <p>Learn a little more about who I am.</p>
     
       </div>
-      <div class="navbar-links">
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu"><span aria-hidden="true">☰</span> Menu</button>
+      <div class="navbar-links" id="site-menu">
         <ul>
           <li><a class="nav-links" href="#bio">Bio</a></li>
           <li><a class="nav-links" href="#gallery">Gallery</a></li>
@@ -30,26 +33,17 @@
       </div>
     </nav>
   </header>
-  <main><section id="hobbies">
-    <h2>My Hobbies</h2>
-    <ul>
-        <li>Listening to music</li>
-        <li>Taking pictures</li>
-        <li>Spending time with friends</li>
-    </ul>
+  <main><section id="bio">
+  <h2>About Me</h2>
+  <p>My name is Macarious Farag, and this website is a place to introduce myself, share my interests, and show the web development skills I have been practicing. I am interested in technology and computer science, especially the ways that websites and software can solve everyday problems. Building this project has helped me understand how the different parts of a website work together. HTML gives a page structure, CSS controls its appearance, and GitHub provides a way to organize changes and publish the finished result.</p>
+  <p>One of my goals is to keep learning and become more comfortable working with technology. I want to improve my ability to solve problems, pay attention to details, and explain my ideas clearly. I also enjoy spending time with friends and family. Having a balance between school, personal interests, and time with the people around me is important. This portfolio represents a starting point for future projects and gives me a place to demonstrate my progress.</p>
 </section>
-    <section id="bio">
-      <h2>About Me</h2>
-      <p>Hi! Welcome to my website. I enjoy spending time with my friends and family, learning new things, and having fun.</p>
-    </section>
-    <section>
-      <h2>My Hobbies</h2>
-      <p>In my free time, I enjoy listening to music, watching movies, and hanging out with friends. I also like trying new activities.</p>
-    </section>
-    <section>
-      <h2>My Goals</h2>
-      <p>My goals are to do well in school, keep improving my skills, and build a successful future.</p>
-    </section> 
+<section id="hobbies">
+  <h2>My Hobbies</h2>
+  <ul><li>Listening to music</li><li>Taking pictures</li><li>Spending time with friends</li><li>Watching movies</li></ul>
+  <p>Music is one of my favorite ways to relax and enjoy my free time. Different songs can fit different moods, and discovering new music is a simple way to find something interesting. Photography is another hobby that lets me pay attention to details, lighting, and composition. A picture can capture a moment that would otherwise be forgotten. These ideas also connect to web design because selecting and arranging images can make a page more personal and visually appealing.</p>
+  <p>I enjoy watching movies and spending time with friends as well. Trying new activities and sharing experiences with other people helps me take a break from schoolwork. My hobbies remind me that creativity is not limited to writing code. It can also involve choosing colors, telling stories, and finding new ways to communicate. I hope to bring that same curiosity to future technology projects.</p>
+</section>
 <section id="gallery">
     <h2>My Photo Gallery</h2>
     <hr>
@@ -73,17 +67,16 @@
     </figure>
 </section>
 
-<article>
-    <h2>Blog</h2>
-
-    <div id="lit">
-        <p>So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.</p>
-
-<p>Alice opened the door and found that it led into a small passage, not much larger than a rat-hole: she knelt down and looked along the passage into the loveliest garden you ever saw. How she longed to get out of that dark hall, and wander about among those beds of bright flowers and those cool fountains, but she could not even get her head through the doorway.</p>
-
-<p>Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, 'and what is the use of a book,' thought Alice 'without pictures or conversation?'</p>
-    </div>
-</article>
+<article id="lit"><h2>Blog: CSS Animation</h2><div class="blog-copy"><h3>What is CSS animation?</h3><p>CSS animation is a way of changing the appearance of an element over time using rules in a stylesheet. A website does not need to remain completely still when someone opens it. A small movement can draw attention to a button, explain a change in state, or make a demonstration easier to understand. For a personal portfolio, animation can also give the design a sense of personality. The important part is to use it with a purpose rather than making every object move. An animated element should support the information on the page instead of competing with it.</p>
+<h3>Understanding keyframes</h3><p>A keyframe describes a particular stage in an animation. The browser uses these stages to work out how an element should change between them. For example, a card might begin in its normal position, move upward halfway through the sequence, and return to its original position at the end. The CSS rule that defines these stages has a name, and another rule connects that name to the element. This separation is useful because the same sequence can be reused for several elements. The designer can adjust the timing without having to rewrite the entire movement.</p>
+<h3>Timing and control</h3><p>The duration of an animation affects how visitors experience it. A short animation can make an interaction feel responsive, while a slower one may be useful when showing how a design works. Timing functions also influence the movement. A linear timing function keeps progress consistent, while ease-in-out starts and finishes more gradually. Animations can run once, repeat a chosen number of times, or continue indefinitely. I prefer short demonstrations that visitors can start themselves. That approach gives the person viewing the website control and keeps the rest of the page calm.</p>
+<h3>Performance matters</h3><p>Not every CSS property has the same cost when it changes. Adjusting a property such as width can require the browser to recalculate the positions of other elements. Moving an element with transform or changing its opacity is often a better starting point for smooth visual effects. The web.dev performance guide recommends checking how animated properties affect rendering rather than assuming that every animation will perform well. This matters on phones, where processing power and battery life can be limited. A simple effect that works consistently is more valuable than a complicated effect that makes a website difficult to use.</p>
+<h3>Making animation accessible</h3><p>Some people experience discomfort when a website contains unexpected movement. Others may simply prefer a quieter experience. The reduced motion setting gives developers a way to respect that choice through CSS. When the setting is enabled, the demonstration on this page removes the movement. Important information remains visible, and the button still has a clear label. I also avoid using animation as the only way to communicate information. Keyboard users should be able to activate a demonstration just as mouse users can, and the focus indicator should remain visible while they interact with it.</p>
+<h3>Putting the idea into practice</h3><p>The example below uses a gold square on a navy background. When the visitor selects the play button, the square moves upward and returns to its starting point. The example uses a named keyframe sequence and a short duration to illustrate the relationship between the animation rules and the object on screen. The gallery also uses a subtle image effect when a pointer hovers over a picture. These examples demonstrate two different approaches: a planned keyframe sequence and a small transition between states. Both are designed to fit the existing colors and layout rather than changing the entire website.</p>
+<h3>Conclusion</h3><p>CSS animation is a practical tool for adding visual feedback and interest to a website. Learning the basic concepts of keyframes, timing, performance, and accessibility makes it easier to choose the right effect for a particular situation. A successful animation is not necessarily the most impressive one. It is the one that improves the experience without making the content harder to read or navigate. This project demonstrates how a simple animation can fit into a responsive personal website while keeping the design professional and approachable.</p></div><figure class="animation-demo"><div class="demo-stage"><span class="demo-square" aria-hidden="true">MF</span></div><figcaption>Interactive keyframe example: a square rises and returns.</figcaption><button type="button" class="contact-button" id="play-demo">Play animation</button><pre><code>@keyframes rise {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-24px); }
+}</code></pre></figure><h3>References</h3><ul><li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using">MDN: Using CSS animations</a></li><li><a href="https://web.dev/articles/animations-guide">web.dev: High-performance CSS animations</a></li><li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/%40media/prefers-reduced-motion">MDN: Reduced motion</a></li></ul></article>
     <section id="video-section" aria-labelledby="video-heading">
       <h2 id="video-heading">My Midterm Website Video</h2>
       <figure>
@@ -151,8 +144,10 @@
     </section>
   </main>
   <footer>
-    <p>&copy; 2026 <span class="name">Your Name</span>. All rights reserved.</p>
+    <p>&copy; 2026 <span class="name">Macarious Farag</span>. All rights reserved.</p>
+    <p><a href="https://github.com/macariousfarag05/about-me">View my GitHub repository</a></p>
   </footer>
   <script src="https://web3forms.com/client/script.js" async defer></script>
+  <script src="js/site.js" defer></script>
 </body>
 </html>
