@@ -85,9 +85,61 @@
         <figcaption>My 30–60 second screencast showing the website I created for my IDMX-225 Midterm.</figcaption>
       </figure>
     </section>
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>Have a question or want to say hello? Send me a message.</p>
+      <form method="post" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="paste-your-own-key-here">
+        <input type="hidden" name="subject" value="New message from my About Me page">
+        <input type="hidden" name="redirect" value="https://macariousfarag05.github.io/about-me/thanks.html">
+        <fieldset class="contact-fields">
+          <legend>Contact Form</legend>
+          <div class="contact-grid">
+            <div class="form-field">
+              <label for="contact-name">Name (required)</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email (required)</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-phone">Phone (optional)</label>
+              <input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number">
+            </div>
+            <div class="form-field">
+              <label for="contact-phone-type">Phone type (optional)</label>
+              <select id="contact-phone-type" name="phone_type">
+                <option value="">Choose a phone type</option>
+                <option value="Mobile">Mobile</option>
+                <option value="Home">Home</option>
+                <option value="Work">Work</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-field form-wide">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here"></textarea>
+            </div>
+            <fieldset class="followup form-wide">
+              <legend>Would you like a follow-up?</legend>
+              <ul>
+                <li><label><input type="radio" name="followup" value="Yes"> Yes, please</label></li>
+                <li><label><input type="radio" name="followup" value="No" checked> No, thank you</label></li>
+              </ul>
+            </fieldset>
+            <div class="form-wide captcha-wrap">
+              <div data-class="h-captcha" data-captcha="true"></div>
+            </div>
+            <button class="contact-button form-wide" type="submit">Send Message</button>
+          </div>
+        </fieldset>
+      </form>
+    </section>
   </main>
   <footer>
     <p>&copy; 2026 <span class="name">Your Name</span>. All rights reserved.</p>
   </footer>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>
