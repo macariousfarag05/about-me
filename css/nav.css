@@ -1,0 +1,69 @@
+/* make scrolling smooth */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+/* Remove outer body spacing so the header sits at the top */
+body { margin: 0; }
+body > header { padding: 1rem; }
+
+/* Restore spacing for page sections and fragment links */
+main { padding-inline: 1.25rem; }
+#bio, #gallery, #lit, #contact { scroll-margin-top: 3rem; }
+
+/* navbar */
+.navbar {
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* logo */
+.logo { text-align: center; min-width: 0; }
+.logo h1 {
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  margin: .25rem 0;
+}
+.logo p { margin: .25rem 0; }
+.logo img { width: 3rem; height: auto; }
+
+/* navigation list */
+.navbar-links { width: 100%; }
+.navbar-links ul {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: .35rem;
+}
+
+/* Header links and hover/focus styles */
+.nav-links {
+  display: block;
+  padding: .55rem 1rem;
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: .4rem;
+  white-space: nowrap;
+  text-align: center;
+}
+.nav-links:hover, .nav-links:focus-visible {
+  background: var(--gold);
+  color: var(--navy);
+}
+.nav-links:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+
+/* Wide-screen navigation: no wrapped link text */
+@media screen and (min-width: 60em) {
+  body > header { padding: 1rem 2rem; }
+  .navbar { flex-direction: row; justify-content: space-between; }
+  .logo { text-align: left; }
+  .navbar-links { width: auto; }
+  .navbar-links ul { flex-direction: row; align-items: center; }
+}
